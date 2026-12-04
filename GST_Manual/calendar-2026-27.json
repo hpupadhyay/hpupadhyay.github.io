@@ -1,0 +1,531 @@
+{
+  "schemaVersion": 1,
+  "revision": 1,
+  "fy": "2026-27",
+  "periodStart": "2026-04-01",
+  "periodEnd": "2027-03-31",
+  "generatedAt": "2026-12-04",
+  "sourceNote": "Usual statutory dates. Extensions are common; verify against the GST portal and the latest notifications before relying on any date.",
+  "events": [
+    {
+      "id": "gstr1-2026-04",
+      "date": "2026-05-11",
+      "title": "GSTR-1 for Apr 2026",
+      "note": "Monthly filers",
+      "type": "return",
+      "form": "GSTR-1",
+      "period": "2026-04",
+      "frequency": "monthly"
+    },
+    {
+      "id": "iff-2026-04",
+      "date": "2026-05-13",
+      "title": "IFF for Apr 2026",
+      "note": "QRMP filers - optional invoice upload for the first two months",
+      "type": "filing",
+      "form": "IFF",
+      "period": "2026-04",
+      "frequency": "monthly"
+    },
+    {
+      "id": "gstr3b-2026-04",
+      "date": "2026-05-20",
+      "title": "GSTR-3B for Apr 2026",
+      "note": "Monthly filers",
+      "type": "return",
+      "form": "GSTR-3B",
+      "period": "2026-04",
+      "frequency": "monthly"
+    },
+    {
+      "id": "pmt06-2026-04",
+      "date": "2026-05-25",
+      "title": "PMT-06 for Apr 2026",
+      "note": "QRMP filers - tax payment for the first two months",
+      "type": "payment",
+      "form": "PMT-06",
+      "period": "2026-04",
+      "frequency": "monthly"
+    },
+    {
+      "id": "gstr1-2026-05",
+      "date": "2026-06-11",
+      "title": "GSTR-1 for May 2026",
+      "note": "Monthly filers",
+      "type": "return",
+      "form": "GSTR-1",
+      "period": "2026-05",
+      "frequency": "monthly"
+    },
+    {
+      "id": "iff-2026-05",
+      "date": "2026-06-13",
+      "title": "IFF for May 2026",
+      "note": "QRMP filers - optional invoice upload for the first two months",
+      "type": "filing",
+      "form": "IFF",
+      "period": "2026-05",
+      "frequency": "monthly"
+    },
+    {
+      "id": "gstr3b-2026-05",
+      "date": "2026-06-20",
+      "title": "GSTR-3B for May 2026",
+      "note": "Monthly filers",
+      "type": "return",
+      "form": "GSTR-3B",
+      "period": "2026-05",
+      "frequency": "monthly"
+    },
+    {
+      "id": "pmt06-2026-05",
+      "date": "2026-06-25",
+      "title": "PMT-06 for May 2026",
+      "note": "QRMP filers - tax payment for the first two months",
+      "type": "payment",
+      "form": "PMT-06",
+      "period": "2026-05",
+      "frequency": "monthly"
+    },
+    {
+      "id": "gstr1-2026-06",
+      "date": "2026-07-11",
+      "title": "GSTR-1 for Jun 2026",
+      "note": "Monthly filers",
+      "type": "return",
+      "form": "GSTR-1",
+      "period": "2026-06",
+      "frequency": "monthly"
+    },
+    {
+      "id": "gstr1-2026-Q1",
+      "date": "2026-07-13",
+      "title": "Quarterly GSTR-1 for Apr-Jun 2026",
+      "note": "QRMP filers",
+      "type": "return",
+      "form": "GSTR-1",
+      "period": "2026-Q1",
+      "frequency": "quarterly"
+    },
+    {
+      "id": "gstr3b-2026-06",
+      "date": "2026-07-20",
+      "title": "GSTR-3B for Jun 2026",
+      "note": "Monthly filers",
+      "type": "return",
+      "form": "GSTR-3B",
+      "period": "2026-06",
+      "frequency": "monthly"
+    },
+    {
+      "id": "gstr3b-2026-Q1",
+      "date": "2026-07-22",
+      "title": "Quarterly GSTR-3B for Apr-Jun 2026",
+      "note": "QRMP filers - 22nd or 24th depending on State",
+      "type": "return",
+      "form": "GSTR-3B",
+      "period": "2026-Q1",
+      "frequency": "quarterly"
+    },
+    {
+      "id": "gstr1-2026-07",
+      "date": "2026-08-11",
+      "title": "GSTR-1 for Jul 2026",
+      "note": "Monthly filers",
+      "type": "return",
+      "form": "GSTR-1",
+      "period": "2026-07",
+      "frequency": "monthly"
+    },
+    {
+      "id": "iff-2026-07",
+      "date": "2026-08-13",
+      "title": "IFF for Jul 2026",
+      "note": "QRMP filers - optional invoice upload for the first two months",
+      "type": "filing",
+      "form": "IFF",
+      "period": "2026-07",
+      "frequency": "monthly"
+    },
+    {
+      "id": "gstr3b-2026-07",
+      "date": "2026-08-20",
+      "title": "GSTR-3B for Jul 2026",
+      "note": "Monthly filers",
+      "type": "return",
+      "form": "GSTR-3B",
+      "period": "2026-07",
+      "frequency": "monthly"
+    },
+    {
+      "id": "pmt06-2026-07",
+      "date": "2026-08-25",
+      "title": "PMT-06 for Jul 2026",
+      "note": "QRMP filers - tax payment for the first two months",
+      "type": "payment",
+      "form": "PMT-06",
+      "period": "2026-07",
+      "frequency": "monthly"
+    },
+    {
+      "id": "gstr1-2026-08",
+      "date": "2026-09-11",
+      "title": "GSTR-1 for Aug 2026",
+      "note": "Monthly filers",
+      "type": "return",
+      "form": "GSTR-1",
+      "period": "2026-08",
+      "frequency": "monthly"
+    },
+    {
+      "id": "iff-2026-08",
+      "date": "2026-09-13",
+      "title": "IFF for Aug 2026",
+      "note": "QRMP filers - optional invoice upload for the first two months",
+      "type": "filing",
+      "form": "IFF",
+      "period": "2026-08",
+      "frequency": "monthly"
+    },
+    {
+      "id": "gstr3b-2026-08",
+      "date": "2026-09-20",
+      "title": "GSTR-3B for Aug 2026",
+      "note": "Monthly filers",
+      "type": "return",
+      "form": "GSTR-3B",
+      "period": "2026-08",
+      "frequency": "monthly"
+    },
+    {
+      "id": "pmt06-2026-08",
+      "date": "2026-09-25",
+      "title": "PMT-06 for Aug 2026",
+      "note": "QRMP filers - tax payment for the first two months",
+      "type": "payment",
+      "form": "PMT-06",
+      "period": "2026-08",
+      "frequency": "monthly"
+    },
+    {
+      "id": "gstr1-2026-09",
+      "date": "2026-10-11",
+      "title": "GSTR-1 for Sep 2026",
+      "note": "Monthly filers",
+      "type": "return",
+      "form": "GSTR-1",
+      "period": "2026-09",
+      "frequency": "monthly"
+    },
+    {
+      "id": "gstr1-2026-Q2",
+      "date": "2026-10-13",
+      "title": "Quarterly GSTR-1 for Jul-Sep 2026",
+      "note": "QRMP filers",
+      "type": "return",
+      "form": "GSTR-1",
+      "period": "2026-Q2",
+      "frequency": "quarterly"
+    },
+    {
+      "id": "gstr3b-2026-09",
+      "date": "2026-10-20",
+      "title": "GSTR-3B for Sep 2026",
+      "note": "Monthly filers",
+      "type": "return",
+      "form": "GSTR-3B",
+      "period": "2026-09",
+      "frequency": "monthly"
+    },
+    {
+      "id": "gstr3b-2026-Q2",
+      "date": "2026-10-22",
+      "title": "Quarterly GSTR-3B for Jul-Sep 2026",
+      "note": "QRMP filers - 22nd or 24th depending on State",
+      "type": "return",
+      "form": "GSTR-3B",
+      "period": "2026-Q2",
+      "frequency": "quarterly"
+    },
+    {
+      "id": "gstr1-2026-10",
+      "date": "2026-11-11",
+      "title": "GSTR-1 for Oct 2026",
+      "note": "Monthly filers",
+      "type": "return",
+      "form": "GSTR-1",
+      "period": "2026-10",
+      "frequency": "monthly"
+    },
+    {
+      "id": "iff-2026-10",
+      "date": "2026-11-13",
+      "title": "IFF for Oct 2026",
+      "note": "QRMP filers - optional invoice upload for the first two months",
+      "type": "filing",
+      "form": "IFF",
+      "period": "2026-10",
+      "frequency": "monthly"
+    },
+    {
+      "id": "gstr3b-2026-10",
+      "date": "2026-11-20",
+      "title": "GSTR-3B for Oct 2026",
+      "note": "Monthly filers",
+      "type": "return",
+      "form": "GSTR-3B",
+      "period": "2026-10",
+      "frequency": "monthly"
+    },
+    {
+      "id": "pmt06-2026-10",
+      "date": "2026-11-25",
+      "title": "PMT-06 for Oct 2026",
+      "note": "QRMP filers - tax payment for the first two months",
+      "type": "payment",
+      "form": "PMT-06",
+      "period": "2026-10",
+      "frequency": "monthly"
+    },
+    {
+      "id": "itc-deadline-2025-26",
+      "date": "2026-11-30",
+      "title": "Last date for ITC of FY 2025-26",
+      "note": "Section 16(4) - claim in GSTR-3B before this date",
+      "type": "deadline",
+      "form": "ITC",
+      "period": "2025-26",
+      "frequency": "annual"
+    },
+    {
+      "id": "gstr1-2026-11",
+      "date": "2026-12-11",
+      "title": "GSTR-1 for Nov 2026",
+      "note": "Monthly filers",
+      "type": "return",
+      "form": "GSTR-1",
+      "period": "2026-11",
+      "frequency": "monthly"
+    },
+    {
+      "id": "iff-2026-11",
+      "date": "2026-12-13",
+      "title": "IFF for Nov 2026",
+      "note": "QRMP filers - optional invoice upload for the first two months",
+      "type": "filing",
+      "form": "IFF",
+      "period": "2026-11",
+      "frequency": "monthly"
+    },
+    {
+      "id": "gstr3b-2026-11",
+      "date": "2026-12-20",
+      "title": "GSTR-3B for Nov 2026",
+      "note": "Monthly filers",
+      "type": "return",
+      "form": "GSTR-3B",
+      "period": "2026-11",
+      "frequency": "monthly"
+    },
+    {
+      "id": "pmt06-2026-11",
+      "date": "2026-12-25",
+      "title": "PMT-06 for Nov 2026",
+      "note": "QRMP filers - tax payment for the first two months",
+      "type": "payment",
+      "form": "PMT-06",
+      "period": "2026-11",
+      "frequency": "monthly"
+    },
+    {
+      "id": "gstr9-gstr9c-2025-26",
+      "date": "2026-12-31",
+      "title": "GSTR-9 and GSTR-9C for FY 2025-26",
+      "note": "Subject to notification; GSTR-9C where turnover exceeds Rs. 5 crore",
+      "type": "return",
+      "form": "GSTR-9 / GSTR-9C",
+      "period": "2025-26",
+      "frequency": "annual"
+    },
+    {
+      "id": "gstr1-2026-12",
+      "date": "2027-01-11",
+      "title": "GSTR-1 for Dec 2026",
+      "note": "Monthly filers",
+      "type": "return",
+      "form": "GSTR-1",
+      "period": "2026-12",
+      "frequency": "monthly"
+    },
+    {
+      "id": "gstr1-2026-Q3",
+      "date": "2027-01-13",
+      "title": "Quarterly GSTR-1 for Oct-Dec 2026",
+      "note": "QRMP filers",
+      "type": "return",
+      "form": "GSTR-1",
+      "period": "2026-Q3",
+      "frequency": "quarterly"
+    },
+    {
+      "id": "gstr3b-2026-12",
+      "date": "2027-01-20",
+      "title": "GSTR-3B for Dec 2026",
+      "note": "Monthly filers",
+      "type": "return",
+      "form": "GSTR-3B",
+      "period": "2026-12",
+      "frequency": "monthly"
+    },
+    {
+      "id": "gstr3b-2026-Q3",
+      "date": "2027-01-22",
+      "title": "Quarterly GSTR-3B for Oct-Dec 2026",
+      "note": "QRMP filers - 22nd or 24th depending on State",
+      "type": "return",
+      "form": "GSTR-3B",
+      "period": "2026-Q3",
+      "frequency": "quarterly"
+    },
+    {
+      "id": "gstr1-2027-01",
+      "date": "2027-02-11",
+      "title": "GSTR-1 for Jan 2027",
+      "note": "Monthly filers",
+      "type": "return",
+      "form": "GSTR-1",
+      "period": "2027-01",
+      "frequency": "monthly"
+    },
+    {
+      "id": "iff-2027-01",
+      "date": "2027-02-13",
+      "title": "IFF for Jan 2027",
+      "note": "QRMP filers - optional invoice upload for the first two months",
+      "type": "filing",
+      "form": "IFF",
+      "period": "2027-01",
+      "frequency": "monthly"
+    },
+    {
+      "id": "gstr3b-2027-01",
+      "date": "2027-02-20",
+      "title": "GSTR-3B for Jan 2027",
+      "note": "Monthly filers",
+      "type": "return",
+      "form": "GSTR-3B",
+      "period": "2027-01",
+      "frequency": "monthly"
+    },
+    {
+      "id": "pmt06-2027-01",
+      "date": "2027-02-25",
+      "title": "PMT-06 for Jan 2027",
+      "note": "QRMP filers - tax payment for the first two months",
+      "type": "payment",
+      "form": "PMT-06",
+      "period": "2027-01",
+      "frequency": "monthly"
+    },
+    {
+      "id": "gstr1-2027-02",
+      "date": "2027-03-11",
+      "title": "GSTR-1 for Feb 2027",
+      "note": "Monthly filers",
+      "type": "return",
+      "form": "GSTR-1",
+      "period": "2027-02",
+      "frequency": "monthly"
+    },
+    {
+      "id": "iff-2027-02",
+      "date": "2027-03-13",
+      "title": "IFF for Feb 2027",
+      "note": "QRMP filers - optional invoice upload for the first two months",
+      "type": "filing",
+      "form": "IFF",
+      "period": "2027-02",
+      "frequency": "monthly"
+    },
+    {
+      "id": "gstr3b-2027-02",
+      "date": "2027-03-20",
+      "title": "GSTR-3B for Feb 2027",
+      "note": "Monthly filers",
+      "type": "return",
+      "form": "GSTR-3B",
+      "period": "2027-02",
+      "frequency": "monthly"
+    },
+    {
+      "id": "pmt06-2027-02",
+      "date": "2027-03-25",
+      "title": "PMT-06 for Feb 2027",
+      "note": "QRMP filers - tax payment for the first two months",
+      "type": "payment",
+      "form": "PMT-06",
+      "period": "2027-02",
+      "frequency": "monthly"
+    },
+    {
+      "id": "gstr1-2027-03",
+      "date": "2027-04-11",
+      "title": "GSTR-1 for Mar 2027",
+      "note": "Monthly filers",
+      "type": "return",
+      "form": "GSTR-1",
+      "period": "2027-03",
+      "frequency": "monthly"
+    },
+    {
+      "id": "gstr1-2026-Q4",
+      "date": "2027-04-13",
+      "title": "Quarterly GSTR-1 for Jan-Mar 2027",
+      "note": "QRMP filers",
+      "type": "return",
+      "form": "GSTR-1",
+      "period": "2026-Q4",
+      "frequency": "quarterly"
+    },
+    {
+      "id": "gstr3b-2027-03",
+      "date": "2027-04-20",
+      "title": "GSTR-3B for Mar 2027",
+      "note": "Monthly filers",
+      "type": "return",
+      "form": "GSTR-3B",
+      "period": "2027-03",
+      "frequency": "monthly"
+    },
+    {
+      "id": "gstr3b-2026-Q4",
+      "date": "2027-04-22",
+      "title": "Quarterly GSTR-3B for Jan-Mar 2027",
+      "note": "QRMP filers - 22nd or 24th depending on State",
+      "type": "return",
+      "form": "GSTR-3B",
+      "period": "2026-Q4",
+      "frequency": "quarterly"
+    },
+    {
+      "id": "itc-deadline-2026-27",
+      "date": "2027-11-30",
+      "title": "Last date for ITC of FY 2026-27",
+      "note": "Section 16(4) - claim in GSTR-3B before this date",
+      "type": "deadline",
+      "form": "ITC",
+      "period": "2026-27",
+      "frequency": "annual"
+    },
+    {
+      "id": "gstr9-gstr9c-2026-27",
+      "date": "2027-12-31",
+      "title": "GSTR-9 and GSTR-9C for FY 2026-27",
+      "note": "Subject to notification; GSTR-9C where turnover exceeds Rs. 5 crore",
+      "type": "return",
+      "form": "GSTR-9 / GSTR-9C",
+      "period": "2026-27",
+      "frequency": "annual"
+    }
+  ]
+}
