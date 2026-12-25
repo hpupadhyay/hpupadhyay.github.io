@@ -1,0 +1,860 @@
+{
+    "revision":  1,
+    "fy":  "2027-28",
+    "periodStart":  "2027-04-01",
+    "periodEnd":  "2028-03-31",
+    "generatedAt":  "2026-12-25",
+    "sourceNote":  "Normal statutory dates for FY 2027-28, including the FY 2026-27 tail. Government notifications may extend dates. Verify on the income-tax, GST, MCA and EPFO portals before acting. This is a planning aid, not legal advice.",
+    "events":  [
+                   {
+                       "id":  "gstr7-8-2027-04",
+                       "date":  "2027-04-10",
+                       "title":  "GSTR-7 / GSTR-8",
+                       "note":  "TDS/TCS under GST for Apr 2027 (10th). Verify applicability.",
+                       "type":  "gst",
+                       "form":  "GSTR-7/8",
+                       "period":  "2027-04",
+                       "frequency":  "monthly"
+                   },
+                   {
+                       "id":  "gstr1-2027-04",
+                       "date":  "2027-04-11",
+                       "title":  "GSTR-1",
+                       "note":  "Outward supplies return for Apr 2027 (11th).",
+                       "type":  "gst",
+                       "form":  "GSTR-1",
+                       "period":  "2027-04",
+                       "frequency":  "monthly"
+                   },
+                   {
+                       "id":  "pf-esi-2027-04",
+                       "date":  "2027-04-15",
+                       "title":  "PF / ESI",
+                       "note":  "Monthly PF and ESI deposit for Apr 2027 (15th).",
+                       "type":  "labour",
+                       "form":  "PF/ESI",
+                       "period":  "2027-04",
+                       "frequency":  "monthly"
+                   },
+                   {
+                       "id":  "gstr3b-2027-04",
+                       "date":  "2027-04-20",
+                       "title":  "GSTR-3B",
+                       "note":  "Summary return and tax payment for Apr 2027 (20th).",
+                       "type":  "gst",
+                       "form":  "GSTR-3B",
+                       "period":  "2027-04",
+                       "frequency":  "monthly"
+                   },
+                   {
+                       "id":  "tds-march-2027-deposit",
+                       "date":  "2027-04-30",
+                       "title":  "TDS / TCS deposit - March 2027",
+                       "note":  "Deposit of tax deducted or collected in March 2027 (30 April).",
+                       "type":  "it",
+                       "form":  "TDS/TCS",
+                       "period":  "2026-27",
+                       "frequency":  "monthly"
+                   },
+                   {
+                       "id":  "bank-audit-2027-28",
+                       "date":  "2027-04-30",
+                       "title":  "Bank audit report",
+                       "note":  "Branch or statutory bank audit report for FY 2026-27. Verify the applicable date with the bank and RBI calendar.",
+                       "type":  "audit",
+                       "form":  "Bank audit",
+                       "period":  "2026-27",
+                       "frequency":  "annual"
+                   },
+                   {
+                       "id":  "tds-deposit-2027-05",
+                       "date":  "2027-05-07",
+                       "title":  "TDS / TCS deposit",
+                       "note":  "Deposit of tax deducted or collected in the previous month (7th).",
+                       "type":  "it",
+                       "form":  "TDS/TCS",
+                       "period":  "2027-05",
+                       "frequency":  "monthly"
+                   },
+                   {
+                       "id":  "gstr7-8-2027-05",
+                       "date":  "2027-05-10",
+                       "title":  "GSTR-7 / GSTR-8",
+                       "note":  "TDS/TCS under GST for May 2027 (10th). Verify applicability.",
+                       "type":  "gst",
+                       "form":  "GSTR-7/8",
+                       "period":  "2027-05",
+                       "frequency":  "monthly"
+                   },
+                   {
+                       "id":  "gstr1-2027-05",
+                       "date":  "2027-05-11",
+                       "title":  "GSTR-1",
+                       "note":  "Outward supplies return for May 2027 (11th).",
+                       "type":  "gst",
+                       "form":  "GSTR-1",
+                       "period":  "2027-05",
+                       "frequency":  "monthly"
+                   },
+                   {
+                       "id":  "tcs-27eq-q4-2026-27",
+                       "date":  "2027-05-15",
+                       "title":  "TCS return 27EQ - Q4 FY 2026-27",
+                       "note":  "Quarterly TCS statement for the last quarter of FY 2026-27 (15 May).",
+                       "type":  "it",
+                       "form":  "TCS 27EQ",
+                       "period":  "2026-27",
+                       "frequency":  "quarterly"
+                   },
+                   {
+                       "id":  "pf-esi-2027-05",
+                       "date":  "2027-05-15",
+                       "title":  "PF / ESI",
+                       "note":  "Monthly PF and ESI deposit for May 2027 (15th).",
+                       "type":  "labour",
+                       "form":  "PF/ESI",
+                       "period":  "2027-05",
+                       "frequency":  "monthly"
+                   },
+                   {
+                       "id":  "gstr3b-2027-05",
+                       "date":  "2027-05-20",
+                       "title":  "GSTR-3B",
+                       "note":  "Summary return and tax payment for May 2027 (20th).",
+                       "type":  "gst",
+                       "form":  "GSTR-3B",
+                       "period":  "2027-05",
+                       "frequency":  "monthly"
+                   },
+                   {
+                       "id":  "tds-24q-q4-2026-27",
+                       "date":  "2027-05-31",
+                       "title":  "TDS return 24Q / 26Q - Q4 FY 2026-27",
+                       "note":  "Quarterly TDS statement for the last quarter of FY 2026-27 (31 May).",
+                       "type":  "it",
+                       "form":  "TDS 24Q/26Q",
+                       "period":  "2026-27",
+                       "frequency":  "quarterly"
+                   },
+                   {
+                       "id":  "tds-deposit-2027-06",
+                       "date":  "2027-06-07",
+                       "title":  "TDS / TCS deposit",
+                       "note":  "Deposit of tax deducted or collected in the previous month (7th).",
+                       "type":  "it",
+                       "form":  "TDS/TCS",
+                       "period":  "2027-06",
+                       "frequency":  "monthly"
+                   },
+                   {
+                       "id":  "gstr7-8-2027-06",
+                       "date":  "2027-06-10",
+                       "title":  "GSTR-7 / GSTR-8",
+                       "note":  "TDS/TCS under GST for Jun 2027 (10th). Verify applicability.",
+                       "type":  "gst",
+                       "form":  "GSTR-7/8",
+                       "period":  "2027-06",
+                       "frequency":  "monthly"
+                   },
+                   {
+                       "id":  "gstr1-2027-06",
+                       "date":  "2027-06-11",
+                       "title":  "GSTR-1",
+                       "note":  "Outward supplies return for Jun 2027 (11th).",
+                       "type":  "gst",
+                       "form":  "GSTR-1",
+                       "period":  "2027-06",
+                       "frequency":  "monthly"
+                   },
+                   {
+                       "id":  "form16-2026-27",
+                       "date":  "2027-06-15",
+                       "title":  "Form 16 - FY 2026-27",
+                       "note":  "Issue Form 16 to employees for FY 2026-27 (15 June). Verify the current form.",
+                       "type":  "it",
+                       "form":  "Form 16",
+                       "period":  "2026-27",
+                       "frequency":  "annual"
+                   },
+                   {
+                       "id":  "advance-tax-q1-2027",
+                       "date":  "2027-06-15",
+                       "title":  "Advance tax - Q1 (15%)",
+                       "note":  "First instalment of advance tax for FY 2027-28 (15 June).",
+                       "type":  "it",
+                       "form":  "Advance tax",
+                       "period":  "2027-28",
+                       "frequency":  "quarterly"
+                   },
+                   {
+                       "id":  "pf-esi-2027-06",
+                       "date":  "2027-06-15",
+                       "title":  "PF / ESI",
+                       "note":  "Monthly PF and ESI deposit for Jun 2027 (15th).",
+                       "type":  "labour",
+                       "form":  "PF/ESI",
+                       "period":  "2027-06",
+                       "frequency":  "monthly"
+                   },
+                   {
+                       "id":  "gstr3b-2027-06",
+                       "date":  "2027-06-20",
+                       "title":  "GSTR-3B",
+                       "note":  "Summary return and tax payment for Jun 2027 (20th).",
+                       "type":  "gst",
+                       "form":  "GSTR-3B",
+                       "period":  "2027-06",
+                       "frequency":  "monthly"
+                   },
+                   {
+                       "id":  "tds-deposit-2027-07",
+                       "date":  "2027-07-07",
+                       "title":  "TDS / TCS deposit",
+                       "note":  "Deposit of tax deducted or collected in the previous month (7th).",
+                       "type":  "it",
+                       "form":  "TDS/TCS",
+                       "period":  "2027-07",
+                       "frequency":  "monthly"
+                   },
+                   {
+                       "id":  "gstr7-8-2027-07",
+                       "date":  "2027-07-10",
+                       "title":  "GSTR-7 / GSTR-8",
+                       "note":  "TDS/TCS under GST for Jul 2027 (10th). Verify applicability.",
+                       "type":  "gst",
+                       "form":  "GSTR-7/8",
+                       "period":  "2027-07",
+                       "frequency":  "monthly"
+                   },
+                   {
+                       "id":  "gstr1-2027-07",
+                       "date":  "2027-07-11",
+                       "title":  "GSTR-1",
+                       "note":  "Outward supplies return for Jul 2027 (11th).",
+                       "type":  "gst",
+                       "form":  "GSTR-1",
+                       "period":  "2027-07",
+                       "frequency":  "monthly"
+                   },
+                   {
+                       "id":  "tcs-27eq-q1-2027-28",
+                       "date":  "2027-07-15",
+                       "title":  "TCS return 27EQ - Q1 FY 2027-28",
+                       "note":  "Quarterly TCS statement for Q1 FY 2027-28 (15 July).",
+                       "type":  "it",
+                       "form":  "TCS 27EQ",
+                       "period":  "2027-Q1",
+                       "frequency":  "quarterly"
+                   },
+                   {
+                       "id":  "pf-esi-2027-07",
+                       "date":  "2027-07-15",
+                       "title":  "PF / ESI",
+                       "note":  "Monthly PF and ESI deposit for Jul 2027 (15th).",
+                       "type":  "labour",
+                       "form":  "PF/ESI",
+                       "period":  "2027-07",
+                       "frequency":  "monthly"
+                   },
+                   {
+                       "id":  "gstr3b-2027-07",
+                       "date":  "2027-07-20",
+                       "title":  "GSTR-3B",
+                       "note":  "Summary return and tax payment for Jul 2027 (20th).",
+                       "type":  "gst",
+                       "form":  "GSTR-3B",
+                       "period":  "2027-07",
+                       "frequency":  "monthly"
+                   },
+                   {
+                       "id":  "tds-24q-q1-2027-28",
+                       "date":  "2027-07-31",
+                       "title":  "TDS return 24Q / 26Q - Q1 FY 2027-28",
+                       "note":  "Quarterly TDS statement for Q1 FY 2027-28 (31 July).",
+                       "type":  "it",
+                       "form":  "TDS 24Q/26Q",
+                       "period":  "2027-Q1",
+                       "frequency":  "quarterly"
+                   },
+                   {
+                       "id":  "itr-non-audit-2026-27",
+                       "date":  "2027-07-31",
+                       "title":  "Income-tax return - non-audit",
+                       "note":  "Income-tax return for FY 2026-27 where audit is not required (31 July).",
+                       "type":  "audit",
+                       "form":  "ITR",
+                       "period":  "2026-27",
+                       "frequency":  "annual"
+                   },
+                   {
+                       "id":  "tds-deposit-2027-08",
+                       "date":  "2027-08-07",
+                       "title":  "TDS / TCS deposit",
+                       "note":  "Deposit of tax deducted or collected in the previous month (7th).",
+                       "type":  "it",
+                       "form":  "TDS/TCS",
+                       "period":  "2027-08",
+                       "frequency":  "monthly"
+                   },
+                   {
+                       "id":  "gstr7-8-2027-08",
+                       "date":  "2027-08-10",
+                       "title":  "GSTR-7 / GSTR-8",
+                       "note":  "TDS/TCS under GST for Aug 2027 (10th). Verify applicability.",
+                       "type":  "gst",
+                       "form":  "GSTR-7/8",
+                       "period":  "2027-08",
+                       "frequency":  "monthly"
+                   },
+                   {
+                       "id":  "gstr1-2027-08",
+                       "date":  "2027-08-11",
+                       "title":  "GSTR-1",
+                       "note":  "Outward supplies return for Aug 2027 (11th).",
+                       "type":  "gst",
+                       "form":  "GSTR-1",
+                       "period":  "2027-08",
+                       "frequency":  "monthly"
+                   },
+                   {
+                       "id":  "pf-esi-2027-08",
+                       "date":  "2027-08-15",
+                       "title":  "PF / ESI",
+                       "note":  "Monthly PF and ESI deposit for Aug 2027 (15th).",
+                       "type":  "labour",
+                       "form":  "PF/ESI",
+                       "period":  "2027-08",
+                       "frequency":  "monthly"
+                   },
+                   {
+                       "id":  "gstr3b-2027-08",
+                       "date":  "2027-08-20",
+                       "title":  "GSTR-3B",
+                       "note":  "Summary return and tax payment for Aug 2027 (20th).",
+                       "type":  "gst",
+                       "form":  "GSTR-3B",
+                       "period":  "2027-08",
+                       "frequency":  "monthly"
+                   },
+                   {
+                       "id":  "tds-deposit-2027-09",
+                       "date":  "2027-09-07",
+                       "title":  "TDS / TCS deposit",
+                       "note":  "Deposit of tax deducted or collected in the previous month (7th).",
+                       "type":  "it",
+                       "form":  "TDS/TCS",
+                       "period":  "2027-09",
+                       "frequency":  "monthly"
+                   },
+                   {
+                       "id":  "gstr7-8-2027-09",
+                       "date":  "2027-09-10",
+                       "title":  "GSTR-7 / GSTR-8",
+                       "note":  "TDS/TCS under GST for Sep 2027 (10th). Verify applicability.",
+                       "type":  "gst",
+                       "form":  "GSTR-7/8",
+                       "period":  "2027-09",
+                       "frequency":  "monthly"
+                   },
+                   {
+                       "id":  "gstr1-2027-09",
+                       "date":  "2027-09-11",
+                       "title":  "GSTR-1",
+                       "note":  "Outward supplies return for Sep 2027 (11th).",
+                       "type":  "gst",
+                       "form":  "GSTR-1",
+                       "period":  "2027-09",
+                       "frequency":  "monthly"
+                   },
+                   {
+                       "id":  "pf-esi-2027-09",
+                       "date":  "2027-09-15",
+                       "title":  "PF / ESI",
+                       "note":  "Monthly PF and ESI deposit for Sep 2027 (15th).",
+                       "type":  "labour",
+                       "form":  "PF/ESI",
+                       "period":  "2027-09",
+                       "frequency":  "monthly"
+                   },
+                   {
+                       "id":  "advance-tax-q2-2027",
+                       "date":  "2027-09-15",
+                       "title":  "Advance tax - Q2 (45%)",
+                       "note":  "Second instalment of advance tax for FY 2027-28 (15 September).",
+                       "type":  "it",
+                       "form":  "Advance tax",
+                       "period":  "2027-28",
+                       "frequency":  "quarterly"
+                   },
+                   {
+                       "id":  "gstr3b-2027-09",
+                       "date":  "2027-09-20",
+                       "title":  "GSTR-3B",
+                       "note":  "Summary return and tax payment for Sep 2027 (20th).",
+                       "type":  "gst",
+                       "form":  "GSTR-3B",
+                       "period":  "2027-09",
+                       "frequency":  "monthly"
+                   },
+                   {
+                       "id":  "tax-audit-2027-28",
+                       "date":  "2027-09-30",
+                       "title":  "Tax audit report",
+                       "note":  "Tax audit report for FY 2026-27 (30 September). Verify the current form and any extension.",
+                       "type":  "audit",
+                       "form":  "Tax audit",
+                       "period":  "2026-27",
+                       "frequency":  "annual"
+                   },
+                   {
+                       "id":  "statutory-audit-2027-28",
+                       "date":  "2027-09-30",
+                       "title":  "AGM latest date",
+                       "note":  "Adopt the financial statements for FY 2026-27 at the AGM (30 September). Verify any extension.",
+                       "type":  "audit",
+                       "form":  "Statutory audit",
+                       "period":  "2026-27",
+                       "frequency":  "annual"
+                   },
+                   {
+                       "id":  "dir3-kyc-2027",
+                       "date":  "2027-09-30",
+                       "title":  "DIR-3 KYC",
+                       "note":  "Director KYC (30 September).",
+                       "type":  "roc",
+                       "form":  "DIR-3 KYC",
+                       "period":  "2027-28",
+                       "frequency":  "annual"
+                   },
+                   {
+                       "id":  "tds-deposit-2027-10",
+                       "date":  "2027-10-07",
+                       "title":  "TDS / TCS deposit",
+                       "note":  "Deposit of tax deducted or collected in the previous month (7th).",
+                       "type":  "it",
+                       "form":  "TDS/TCS",
+                       "period":  "2027-10",
+                       "frequency":  "monthly"
+                   },
+                   {
+                       "id":  "gstr7-8-2027-10",
+                       "date":  "2027-10-10",
+                       "title":  "GSTR-7 / GSTR-8",
+                       "note":  "TDS/TCS under GST for Oct 2027 (10th). Verify applicability.",
+                       "type":  "gst",
+                       "form":  "GSTR-7/8",
+                       "period":  "2027-10",
+                       "frequency":  "monthly"
+                   },
+                   {
+                       "id":  "gstr1-2027-10",
+                       "date":  "2027-10-11",
+                       "title":  "GSTR-1",
+                       "note":  "Outward supplies return for Oct 2027 (11th).",
+                       "type":  "gst",
+                       "form":  "GSTR-1",
+                       "period":  "2027-10",
+                       "frequency":  "monthly"
+                   },
+                   {
+                       "id":  "tcs-27eq-q2-2027-28",
+                       "date":  "2027-10-15",
+                       "title":  "TCS return 27EQ - Q2 FY 2027-28",
+                       "note":  "Quarterly TCS statement for Q2 FY 2027-28 (15 October).",
+                       "type":  "it",
+                       "form":  "TCS 27EQ",
+                       "period":  "2027-Q2",
+                       "frequency":  "quarterly"
+                   },
+                   {
+                       "id":  "pf-esi-2027-10",
+                       "date":  "2027-10-15",
+                       "title":  "PF / ESI",
+                       "note":  "Monthly PF and ESI deposit for Oct 2027 (15th).",
+                       "type":  "labour",
+                       "form":  "PF/ESI",
+                       "period":  "2027-10",
+                       "frequency":  "monthly"
+                   },
+                   {
+                       "id":  "gstr3b-2027-10",
+                       "date":  "2027-10-20",
+                       "title":  "GSTR-3B",
+                       "note":  "Summary return and tax payment for Oct 2027 (20th).",
+                       "type":  "gst",
+                       "form":  "GSTR-3B",
+                       "period":  "2027-10",
+                       "frequency":  "monthly"
+                   },
+                   {
+                       "id":  "aoc4-2026-27",
+                       "date":  "2027-10-30",
+                       "title":  "AOC-4",
+                       "note":  "File the financial statements for FY 2026-27 (30 October).",
+                       "type":  "roc",
+                       "form":  "AOC-4",
+                       "period":  "2026-27",
+                       "frequency":  "annual"
+                   },
+                   {
+                       "id":  "itr-audit-2026-27",
+                       "date":  "2027-10-31",
+                       "title":  "Income-tax return - audit cases",
+                       "note":  "Income-tax return for FY 2026-27 where audit applies (31 October).",
+                       "type":  "audit",
+                       "form":  "ITR",
+                       "period":  "2026-27",
+                       "frequency":  "annual"
+                   },
+                   {
+                       "id":  "tds-24q-q2-2027-28",
+                       "date":  "2027-10-31",
+                       "title":  "TDS return 24Q / 26Q - Q2 FY 2027-28",
+                       "note":  "Quarterly TDS statement for Q2 FY 2027-28 (31 October).",
+                       "type":  "it",
+                       "form":  "TDS 24Q/26Q",
+                       "period":  "2027-Q2",
+                       "frequency":  "quarterly"
+                   },
+                   {
+                       "id":  "tds-deposit-2027-11",
+                       "date":  "2027-11-07",
+                       "title":  "TDS / TCS deposit",
+                       "note":  "Deposit of tax deducted or collected in the previous month (7th).",
+                       "type":  "it",
+                       "form":  "TDS/TCS",
+                       "period":  "2027-11",
+                       "frequency":  "monthly"
+                   },
+                   {
+                       "id":  "gstr7-8-2027-11",
+                       "date":  "2027-11-10",
+                       "title":  "GSTR-7 / GSTR-8",
+                       "note":  "TDS/TCS under GST for Nov 2027 (10th). Verify applicability.",
+                       "type":  "gst",
+                       "form":  "GSTR-7/8",
+                       "period":  "2027-11",
+                       "frequency":  "monthly"
+                   },
+                   {
+                       "id":  "gstr1-2027-11",
+                       "date":  "2027-11-11",
+                       "title":  "GSTR-1",
+                       "note":  "Outward supplies return for Nov 2027 (11th).",
+                       "type":  "gst",
+                       "form":  "GSTR-1",
+                       "period":  "2027-11",
+                       "frequency":  "monthly"
+                   },
+                   {
+                       "id":  "pf-esi-2027-11",
+                       "date":  "2027-11-15",
+                       "title":  "PF / ESI",
+                       "note":  "Monthly PF and ESI deposit for Nov 2027 (15th).",
+                       "type":  "labour",
+                       "form":  "PF/ESI",
+                       "period":  "2027-11",
+                       "frequency":  "monthly"
+                   },
+                   {
+                       "id":  "gstr3b-2027-11",
+                       "date":  "2027-11-20",
+                       "title":  "GSTR-3B",
+                       "note":  "Summary return and tax payment for Nov 2027 (20th).",
+                       "type":  "gst",
+                       "form":  "GSTR-3B",
+                       "period":  "2027-11",
+                       "frequency":  "monthly"
+                   },
+                   {
+                       "id":  "mgt7-2026-27",
+                       "date":  "2027-11-29",
+                       "title":  "MGT-7",
+                       "note":  "Annual return for FY 2026-27 (29 November).",
+                       "type":  "roc",
+                       "form":  "MGT-7",
+                       "period":  "2026-27",
+                       "frequency":  "annual"
+                   },
+                   {
+                       "id":  "itc-time-limit-2026-27",
+                       "date":  "2027-11-30",
+                       "title":  "GST ITC time limit",
+                       "note":  "Last date for availing input tax credit for FY 2026-27 (30 November).",
+                       "type":  "gst",
+                       "form":  "ITC",
+                       "period":  "2026-27",
+                       "frequency":  "annual"
+                   },
+                   {
+                       "id":  "tds-deposit-2027-12",
+                       "date":  "2027-12-07",
+                       "title":  "TDS / TCS deposit",
+                       "note":  "Deposit of tax deducted or collected in the previous month (7th).",
+                       "type":  "it",
+                       "form":  "TDS/TCS",
+                       "period":  "2027-12",
+                       "frequency":  "monthly"
+                   },
+                   {
+                       "id":  "gstr7-8-2027-12",
+                       "date":  "2027-12-10",
+                       "title":  "GSTR-7 / GSTR-8",
+                       "note":  "TDS/TCS under GST for Dec 2027 (10th). Verify applicability.",
+                       "type":  "gst",
+                       "form":  "GSTR-7/8",
+                       "period":  "2027-12",
+                       "frequency":  "monthly"
+                   },
+                   {
+                       "id":  "gstr1-2027-12",
+                       "date":  "2027-12-11",
+                       "title":  "GSTR-1",
+                       "note":  "Outward supplies return for Dec 2027 (11th).",
+                       "type":  "gst",
+                       "form":  "GSTR-1",
+                       "period":  "2027-12",
+                       "frequency":  "monthly"
+                   },
+                   {
+                       "id":  "advance-tax-q3-2027",
+                       "date":  "2027-12-15",
+                       "title":  "Advance tax - Q3 (75%)",
+                       "note":  "Third instalment of advance tax for FY 2027-28 (15 December).",
+                       "type":  "it",
+                       "form":  "Advance tax",
+                       "period":  "2027-28",
+                       "frequency":  "quarterly"
+                   },
+                   {
+                       "id":  "pf-esi-2027-12",
+                       "date":  "2027-12-15",
+                       "title":  "PF / ESI",
+                       "note":  "Monthly PF and ESI deposit for Dec 2027 (15th).",
+                       "type":  "labour",
+                       "form":  "PF/ESI",
+                       "period":  "2027-12",
+                       "frequency":  "monthly"
+                   },
+                   {
+                       "id":  "gstr3b-2027-12",
+                       "date":  "2027-12-20",
+                       "title":  "GSTR-3B",
+                       "note":  "Summary return and tax payment for Dec 2027 (20th).",
+                       "type":  "gst",
+                       "form":  "GSTR-3B",
+                       "period":  "2027-12",
+                       "frequency":  "monthly"
+                   },
+                   {
+                       "id":  "gstr9-gstr9c-2027-28",
+                       "date":  "2027-12-31",
+                       "title":  "GSTR-9 / GSTR-9C",
+                       "note":  "GST annual return and reconciliation statement for FY 2026-27 (31 December). Verify any extension.",
+                       "type":  "gst",
+                       "form":  "GSTR-9/9C",
+                       "period":  "2026-27",
+                       "frequency":  "annual"
+                   },
+                   {
+                       "id":  "tds-deposit-2028-01",
+                       "date":  "2028-01-07",
+                       "title":  "TDS / TCS deposit",
+                       "note":  "Deposit of tax deducted or collected in the previous month (7th).",
+                       "type":  "it",
+                       "form":  "TDS/TCS",
+                       "period":  "2028-01",
+                       "frequency":  "monthly"
+                   },
+                   {
+                       "id":  "gstr7-8-2028-01",
+                       "date":  "2028-01-10",
+                       "title":  "GSTR-7 / GSTR-8",
+                       "note":  "TDS/TCS under GST for Jan 2028 (10th). Verify applicability.",
+                       "type":  "gst",
+                       "form":  "GSTR-7/8",
+                       "period":  "2028-01",
+                       "frequency":  "monthly"
+                   },
+                   {
+                       "id":  "gstr1-2028-01",
+                       "date":  "2028-01-11",
+                       "title":  "GSTR-1",
+                       "note":  "Outward supplies return for Jan 2028 (11th).",
+                       "type":  "gst",
+                       "form":  "GSTR-1",
+                       "period":  "2028-01",
+                       "frequency":  "monthly"
+                   },
+                   {
+                       "id":  "tcs-27eq-q3-2027-28",
+                       "date":  "2028-01-15",
+                       "title":  "TCS return 27EQ - Q3 FY 2027-28",
+                       "note":  "Quarterly TCS statement for Q3 FY 2027-28 (15 January).",
+                       "type":  "it",
+                       "form":  "TCS 27EQ",
+                       "period":  "2027-Q3",
+                       "frequency":  "quarterly"
+                   },
+                   {
+                       "id":  "pf-esi-2028-01",
+                       "date":  "2028-01-15",
+                       "title":  "PF / ESI",
+                       "note":  "Monthly PF and ESI deposit for Jan 2028 (15th).",
+                       "type":  "labour",
+                       "form":  "PF/ESI",
+                       "period":  "2028-01",
+                       "frequency":  "monthly"
+                   },
+                   {
+                       "id":  "gstr3b-2028-01",
+                       "date":  "2028-01-20",
+                       "title":  "GSTR-3B",
+                       "note":  "Summary return and tax payment for Jan 2028 (20th).",
+                       "type":  "gst",
+                       "form":  "GSTR-3B",
+                       "period":  "2028-01",
+                       "frequency":  "monthly"
+                   },
+                   {
+                       "id":  "tds-24q-q3-2027-28",
+                       "date":  "2028-01-31",
+                       "title":  "TDS return 24Q / 26Q - Q3 FY 2027-28",
+                       "note":  "Quarterly TDS statement for Q3 FY 2027-28 (31 January).",
+                       "type":  "it",
+                       "form":  "TDS 24Q/26Q",
+                       "period":  "2027-Q3",
+                       "frequency":  "quarterly"
+                   },
+                   {
+                       "id":  "tds-deposit-2028-02",
+                       "date":  "2028-02-07",
+                       "title":  "TDS / TCS deposit",
+                       "note":  "Deposit of tax deducted or collected in the previous month (7th).",
+                       "type":  "it",
+                       "form":  "TDS/TCS",
+                       "period":  "2028-02",
+                       "frequency":  "monthly"
+                   },
+                   {
+                       "id":  "gstr7-8-2028-02",
+                       "date":  "2028-02-10",
+                       "title":  "GSTR-7 / GSTR-8",
+                       "note":  "TDS/TCS under GST for Feb 2028 (10th). Verify applicability.",
+                       "type":  "gst",
+                       "form":  "GSTR-7/8",
+                       "period":  "2028-02",
+                       "frequency":  "monthly"
+                   },
+                   {
+                       "id":  "gstr1-2028-02",
+                       "date":  "2028-02-11",
+                       "title":  "GSTR-1",
+                       "note":  "Outward supplies return for Feb 2028 (11th).",
+                       "type":  "gst",
+                       "form":  "GSTR-1",
+                       "period":  "2028-02",
+                       "frequency":  "monthly"
+                   },
+                   {
+                       "id":  "pf-esi-2028-02",
+                       "date":  "2028-02-15",
+                       "title":  "PF / ESI",
+                       "note":  "Monthly PF and ESI deposit for Feb 2028 (15th).",
+                       "type":  "labour",
+                       "form":  "PF/ESI",
+                       "period":  "2028-02",
+                       "frequency":  "monthly"
+                   },
+                   {
+                       "id":  "gstr3b-2028-02",
+                       "date":  "2028-02-20",
+                       "title":  "GSTR-3B",
+                       "note":  "Summary return and tax payment for Feb 2028 (20th).",
+                       "type":  "gst",
+                       "form":  "GSTR-3B",
+                       "period":  "2028-02",
+                       "frequency":  "monthly"
+                   },
+                   {
+                       "id":  "tds-deposit-2028-03",
+                       "date":  "2028-03-07",
+                       "title":  "TDS / TCS deposit",
+                       "note":  "Deposit of tax deducted or collected in the previous month (7th).",
+                       "type":  "it",
+                       "form":  "TDS/TCS",
+                       "period":  "2028-03",
+                       "frequency":  "monthly"
+                   },
+                   {
+                       "id":  "gstr7-8-2028-03",
+                       "date":  "2028-03-10",
+                       "title":  "GSTR-7 / GSTR-8",
+                       "note":  "TDS/TCS under GST for Mar 2028 (10th). Verify applicability.",
+                       "type":  "gst",
+                       "form":  "GSTR-7/8",
+                       "period":  "2028-03",
+                       "frequency":  "monthly"
+                   },
+                   {
+                       "id":  "gstr1-2028-03",
+                       "date":  "2028-03-11",
+                       "title":  "GSTR-1",
+                       "note":  "Outward supplies return for Mar 2028 (11th).",
+                       "type":  "gst",
+                       "form":  "GSTR-1",
+                       "period":  "2028-03",
+                       "frequency":  "monthly"
+                   },
+                   {
+                       "id":  "advance-tax-q4-2027",
+                       "date":  "2028-03-15",
+                       "title":  "Advance tax - Q4 (100%)",
+                       "note":  "Final instalment of advance tax for FY 2027-28 (15 March).",
+                       "type":  "it",
+                       "form":  "Advance tax",
+                       "period":  "2027-28",
+                       "frequency":  "quarterly"
+                   },
+                   {
+                       "id":  "pf-esi-2028-03",
+                       "date":  "2028-03-15",
+                       "title":  "PF / ESI",
+                       "note":  "Monthly PF and ESI deposit for Mar 2028 (15th).",
+                       "type":  "labour",
+                       "form":  "PF/ESI",
+                       "period":  "2028-03",
+                       "frequency":  "monthly"
+                   },
+                   {
+                       "id":  "gstr3b-2028-03",
+                       "date":  "2028-03-20",
+                       "title":  "GSTR-3B",
+                       "note":  "Summary return and tax payment for Mar 2028 (20th).",
+                       "type":  "gst",
+                       "form":  "GSTR-3B",
+                       "period":  "2028-03",
+                       "frequency":  "monthly"
+                   },
+                   {
+                       "id":  "tds-march-2028",
+                       "date":  "2028-03-31",
+                       "title":  "TDS / TCS for March 2028",
+                       "note":  "Deposit is due on 30 April 2028, in the next financial year.",
+                       "type":  "it",
+                       "form":  "TDS/TCS",
+                       "period":  "2027-28",
+                       "frequency":  "monthly"
+                   },
+                   {
+                       "id":  "fy-end-2027-28",
+                       "date":  "2028-03-31",
+                       "title":  "FY 2027-28 ends",
+                       "note":  "Year-end cutoff. Plan stock counts, cut-off procedures and closing evidence.",
+                       "type":  "other",
+                       "form":  "",
+                       "period":  "2027-28",
+                       "frequency":  "annual"
+                   }
+               ]
+}

@@ -1,0 +1,19 @@
+{
+    "schemaVersion":  1,
+    "currentFy":  "2026-27",
+    "calendars":  [
+                      {
+                          "fy":  "2026-27",
+                          "file":  "calendar-2026-27.json",
+                          "revision":  1,
+                          "updatedAt":  "2026-04-01"
+                      },
+                      {
+                          "fy":  "2027-28",
+                          "file":  "calendar-2027-28.json",
+                          "revision":  1,
+                          "updatedAt":  "2026-12-25"
+                      }
+                  ],
+    "updatedAt":  "2026-12-25"
+}
