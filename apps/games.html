@@ -13,7 +13,12 @@
 <nav class="nav">
   <div class="container">
     <a href="../index.html" class="nav-brand">Hari Prasad Upadhyay</a>
-    <div class="nav-links"> <a href="../index.html">Home</a> <a href="apps.html">Apps</a> <a href="games.html" class="active">Games</a> <a href="https://groups.google.com/g/build--test-app-club" target="_blank" class="nav-cta">Join Tester's Group</a> </div>
+    <div class="nav-links">
+      <a href="../index.html">Home</a>
+      <a href="apps.html">Apps</a>
+      <a href="games.html" class="active">Games</a>
+      <a href="https://groups.google.com/g/build--test-app-club" target="_blank" class="nav-cta">Join Tester's Group</a>
+    </div>
     <button class="nav-toggle" onclick="document.querySelector('.nav-links').classList.toggle('open')"><span></span><span></span><span></span></button>
   </div>
 </nav>
@@ -24,24 +29,34 @@
     <h2>Games</h2>
     <p>Offline puzzle games, free to play with ads, no accounts and no in-app purchases. Published games are live on the Play Store; Early Access games are available to registered testers before public release.</p>
   </div>
-  <div class="apps-grid">
-    <h3 class="apps-group" id="published">Published</h3>
-    <p class="apps-empty">No published games yet. Both games are in Early Access below.</p>
 
-    <h3 class="apps-group" id="early-access">Early Access</h3>
-    <div class="app-card">
-      <a class="card-link" href="math-square.html"></a>
-      <img class="icon" src="../assets/math-square.png" alt="Math Square icon showing the solved Easy Level 1 board">
-      <h3>Math Square</h3>
-      <p>4,000 offline 3x3 arithmetic puzzles, daily challenges, hints and statistics  -  no account, works offline.</p>
-      <a class="btn btn-early" href="https://play.google.com/apps/testing/com.mathsquare.app" target="_blank">Early Access</a>
+  <div class="tabs" role="tablist" aria-label="Games" data-default="early-access">
+    <button type="button" class="tab" id="tab-published" role="tab" aria-selected="false" aria-controls="published" data-tab="published">Published</button>
+    <button type="button" class="tab active" id="tab-early-access" role="tab" aria-selected="true" aria-controls="early-access" data-tab="early-access">Early Access</button>
+  </div>
+
+  <div class="tab-panel" id="published" role="tabpanel" aria-labelledby="tab-published" data-panel="published">
+    <div class="apps-grid">
+      <p class="apps-empty">No published games yet. Both games are in Early Access under the Early Access tab.</p>
     </div>
-    <div class="app-card">
-      <a class="card-link" href="sudoku-offline.html"></a>
-      <img class="icon" src="../assets/sudoku-offline.png" alt="Sudoku Offline icon">
-      <h3>Sudoku Offline</h3>
-      <p>8,000 classic Sudoku puzzles, daily challenges, notes, hints and statistics  -  no account, works offline.</p>
-      <a class="btn btn-early" href="https://play.google.com/apps/testing/com.sudokuoffline.app" target="_blank">Early Access</a>
+  </div>
+
+  <div class="tab-panel active" id="early-access" role="tabpanel" aria-labelledby="tab-early-access" data-panel="early-access">
+    <div class="apps-grid">
+      <div class="app-card">
+        <a class="card-link" href="math-square.html"></a>
+        <img class="icon" src="../assets/math-square.png" alt="Math Square icon showing the solved Easy Level 1 board">
+        <h3>Math Square</h3>
+        <p>4,000 offline 3x3 arithmetic puzzles, daily challenges, hints and statistics  -  no account, works offline.</p>
+        <a class="btn btn-early" href="https://play.google.com/apps/testing/com.mathsquare.app" target="_blank">Early Access</a>
+      </div>
+      <div class="app-card">
+        <a class="card-link" href="sudoku-offline.html"></a>
+        <img class="icon" src="../assets/sudoku-offline.png" alt="Sudoku Offline icon">
+        <h3>Sudoku Offline</h3>
+        <p>8,000 classic Sudoku puzzles, daily challenges, notes, hints and statistics  -  no account, works offline.</p>
+        <a class="btn btn-early" href="https://play.google.com/apps/testing/com.sudokuoffline.app" target="_blank">Early Access</a>
+      </div>
     </div>
   </div>
 </div>
@@ -54,6 +69,23 @@
     </div>
   </div>
 </footer>
-<script>window.addEventListener('scroll',function(){document.querySelector('.nav').classList.toggle('scrolled',window.scrollY>20)});</script>
+<script>
+window.addEventListener('scroll',function(){document.querySelector('.nav').classList.toggle('scrolled',window.scrollY>20)});
+(function(){
+  var bar=document.querySelector('.tabs');
+  if(!bar)return;
+  var tabs=bar.querySelectorAll('.tab');
+  var panels=document.querySelectorAll('.tab-panel');
+  function activate(name,updateHash){
+    if(!document.querySelector('.tab-panel[data-panel="'+name+'"]'))name=bar.getAttribute('data-default')||tabs[0].getAttribute('data-tab');
+    tabs.forEach(function(t){var on=t.getAttribute('data-tab')===name;t.classList.toggle('active',on);t.setAttribute('aria-selected',on?'true':'false')});
+    panels.forEach(function(p){p.classList.toggle('active',p.getAttribute('data-panel')===name)});
+    if(updateHash&&location.hash!=='#'+name)history.replaceState(null,'','#'+name);
+  }
+  tabs.forEach(function(t){t.addEventListener('click',function(){activate(t.getAttribute('data-tab'),true)})});
+  window.addEventListener('hashchange',function(){activate(location.hash.replace('#',''),false)});
+  activate(location.hash.replace('#',''),false);
+})();
+</script>
 </body>
 </html>

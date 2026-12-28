@@ -439,10 +439,14 @@ img { max-width: 100%; height: auto; display: block; }
   font-family: var(--mono); font-size: 0.8rem;
   letter-spacing: 0.02em; color: var(--muted); margin-top: 14px; max-width: 62ch;
 }
+.tabs { display: flex; gap: 28px; border-bottom: 1px solid var(--line); margin-bottom: 6px; }
+.tab { background: none; border: none; border-bottom: 2px solid transparent; margin-bottom: -1px; padding: 12px 0; cursor: pointer; font-family: var(--mono); font-size: 0.72rem; font-weight: 500; text-transform: uppercase; letter-spacing: 0.09em; color: var(--muted); }
+.tab:hover { color: var(--ink); }
+.tab.active { color: var(--accent); border-bottom-color: var(--accent); }
+.tab-panel { display: none; }
+.tab-panel.active { display: block; }
 .apps-grid { display: flex; flex-direction: column; gap: 0; padding: 0 0 88px; }
-.apps-group { font-family: var(--mono); font-size: 0.7rem; font-weight: 500; text-transform: uppercase; letter-spacing: 0.09em; color: var(--muted); margin: 28px 0 6px; padding-bottom: 8px; border-bottom: 1px solid var(--ink); }
-.apps-group:first-child { margin-top: 0; }
-.apps-empty { color: var(--muted); font-size: 0.95rem; line-height: 1.6; margin: 14px 0 8px; }
+.apps-empty { color: var(--muted); font-size: 0.95rem; line-height: 1.6; margin: 24px 0 8px; }
 .app-card {
   display: grid; grid-template-columns: 52px minmax(0, 1fr) auto;
   grid-template-rows: auto auto;
